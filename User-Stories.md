@@ -65,7 +65,6 @@
 
     * I can click "Delete" to permanently delete a Seddit post I have created.
       * The "Delete" button will verify that I want to delete the Seddit post.
-      * So that if I have closed down my business, I can easily remove my business page.
         * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 
@@ -87,9 +86,9 @@
     * I can view the most upvoted comments.
       * So that I can read thoughts and opinions that other users thought were interesting.
 
-### Updating Reviews
+### Updating Comments
 
-* As a logged in user, I want to be able to edit my reviews by clicking an Edit button associated with the review anywhere that review appears.
+* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment anywhere that comment appears.
     * I can click "Edit" to make permanent changes to reviews I have posted.
       * So that I can fix any errors I make in my reviews.
 
