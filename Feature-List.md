@@ -10,7 +10,7 @@ Seddit, a social media platform for users to share pictures/posts, see other use
 * Only logged-in users can access certain features, such as creating a forum post, or commenting.
 * Users can log out of their accounts anytime and will be redirect to the landing page.
 
-## Post Page
+## Seddit Post Page
 * Logged in users can submit posts with pictures.
 * Logged in users can edit and delete their own posts.
 * All users can view other users' posts.
