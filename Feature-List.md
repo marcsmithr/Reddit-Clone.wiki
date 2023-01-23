@@ -28,7 +28,7 @@ Seddit, a social media platform for users to share pictures/posts, see other use
 ## Likes
 * Logged in users can like and unlike posts.
 
-# Bonus Feature
+# Bonus Features
 ## AWS Implementation
 * When submitting a post, logged in users can upload image files of approved file extensions.
 
