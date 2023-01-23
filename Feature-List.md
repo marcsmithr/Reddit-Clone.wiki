@@ -1,6 +1,6 @@
 # Feature List
 
-Seddit, a social media platform for users to share pictures/posts, see other users posts, and interact with selected communities by liking and commenting.
+Seddit, a social media platform for users to share pictures/posts, see other users posts, and interact with other users and communities by liking and commenting.
 
 ## User Authentication
 
