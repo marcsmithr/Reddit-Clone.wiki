@@ -67,4 +67,41 @@
         * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 
+## Comments and Replies
+
+### Create Comments
+
+* As a logged in user, I want to be able to create a comment on a Seddit post.
+
+  * When I'm on the /s/:community/:id page:
+    *I can write and submit a comment
+      * So that I can engaged in discourse on a topic that interests me.
+
+### Viewing Comments
+
+* As a logged in or logged out user, I want to be able to view all comments on a Seddit post.
+
+  * When I'm on the /s/:community/:id page:
+    * I can view the most upvoted comments.
+      * So that I can read thoughts and opinions that other users thought were interesting.
+
+### Updating Reviews
+
+* As a logged in user, I want to be able to edit my reviews by clicking an Edit button associated with the review anywhere that review appears.
+    * I can click "Edit" to make permanent changes to reviews I have posted.
+      * So that I can fix any errors I make in my reviews.
+
+### Deleting Reviews
+
+* As a logged in user, I want to be able to delete my reviews by clicking a Delete button associated with the review anywhere that review appears.
+    * I can click "Delete" to permanently delete a review I have posted.
+      * So that when I realize I may have misjudged the business , I can easily remove my review.
+
+### Interacting with Reviews
+* Future functionality
+* As a logged in user, I want to be able to interact with other reviews by clicking a button associated with the review being helpful, cool, or interesting.
+    * I can click the associated button to interact with another user's review.
+      * So that I can provide my opinion to other user's reviews.
+
+
 
