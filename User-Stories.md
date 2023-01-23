@@ -58,8 +58,13 @@
     * I can click "Edit" to make permanent changes to Seddit posts I have posted.
       * So that I can fix any errors I make in my Seddit posts.
 
+## Deleting Seddit Posts 
 
-
+* As a logged in and verified user, I want to be able to delete my business by clicking a Delete button associated with my Seddit post anywhere that post appears.
+    * I can click "Delete" to permanently delete a Seddit post I have created.
+      * The "Delete" button will verify that I want to delete the Seddit post.
+      * So that if I have closed down my business, I can easily remove my business page.
+        * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 
 
