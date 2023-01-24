@@ -25,12 +25,20 @@ Seddit, a social media platform for users to share pictures/posts, see other use
 * Logged in users can follow and unfollow Sub-Seddits.
 * Logged in user's splash page is populated with recent posts from followed Sub-Seddits
 
-## Likes
-* Logged in users can like and unlike posts.
+## User Profiles
+* Logged in users can see their liked or saved posts.
+* logged in users can see their followed communities
+* Logged in users can change their profile picture
+
+## AWS Implementation
+* When submitting a post, logged in users can upload image files of approved file extensions.
 
 # Bonus Features
 ## AWS Implementation
 * When submitting a post, logged in users can upload image files of approved file extensions.
+
+## Likes
+* Logged in users can like and unlike posts.
 
 ## Search
 * Logged in users can search communities and posts in communities
