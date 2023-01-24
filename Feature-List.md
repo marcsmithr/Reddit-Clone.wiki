@@ -21,9 +21,9 @@ Seddit, a social media platform for users to share pictures/posts, see other use
 *All users can view the comments on a post.
 
 # Future Features
-## Communities
-* Logged in users can follow and unfollow communities.
-* Logged in user's splash page is populated with recent posts from followed communities
+## Sub-Seddits
+* Logged in users can follow and unfollow Sub-Seddits.
+* Logged in user's splash page is populated with recent posts from followed Sub-Seddits
 
 ## Likes
 * Logged in users can like and unlike posts.
