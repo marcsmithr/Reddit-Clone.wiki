@@ -29,8 +29,8 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying the landing page.
 
-## Post Page
-### Create a Post
+## Seddit Post Page
+### Create a Seddit Post
 * As a logged in user, I want to be able to create a new Seddit post 
 
   * I can add and image and text for others to respond to
@@ -89,20 +89,59 @@
 ### Updating Comments
 
 * As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment anywhere that comment appears.
-    * I can click "Edit" to make permanent changes to reviews I have posted.
-      * So that I can fix any errors I make in my reviews.
+    * I can click "Edit" to make permanent changes to comments I have posted.
+      * So that I can fix any errors I make in my comments.
 
-### Deleting Reviews
+### Deleting Comments
 
-* As a logged in user, I want to be able to delete my reviews by clicking a Delete button associated with the review anywhere that review appears.
-    * I can click "Delete" to permanently delete a review I have posted.
-      * So that when I realize I may have misjudged the business , I can easily remove my review.
+* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment anywhere that comment appears.
+    * I can click "Delete" to permanently delete a comment I have posted.
+      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
-### Interacting with Reviews
+### Interacting with Comments
 * Future functionality
-* As a logged in user, I want to be able to interact with other reviews by clicking a button associated with the review being helpful, cool, or interesting.
-    * I can click the associated button to interact with another user's review.
-      * So that I can provide my opinion to other user's reviews.
+* As a logged in user, I want to be able to interact with other comments by clicking a button associated with the a comment
+    * I can click the associated button to interact with another user's comment.
+      * So that I can provide my opinion to other user's comments.
+
+## Communities
+### Create a Seddit Community
+* As a logged in user, I want to be able to create a new Seddit post 
+
+  * I can add and image and text for others to respond to
+  * I can view other user's comments and reply
+    * So that I can engage in a discourse about my post
+
+
+## Viewing Seddit Posts
+* As a logged in or logged out user, I want to be able to view a selection of the most recent Seddit posts
+
+  * When I'm on the splash page: 
+    * I can view the ten most recently posted Seddit posts.
+      * So that I can read and interact with the posts of my communities
+
+  * As a logged in or logged out user, I want to be able to view a specific Seddit post and its associated comments and likes.
+
+    * When I'm on the /s/:community/:id page:
+      * I can view the content of the Seddit post, as well as the associated comments and likes.
+        * So that I can read and interact with the posts of my communities, and add to the discourse in the comments.
+
+## Updating Seddit Posts
+
+* As a logged in user, I want to be able to edit my Seddit posts by clicking an Edit button associated with the Seddit post anywhere that post appears.
+
+  * When I'm on the splash page, /s/:community/:id, or /users/:id/fauxtweets pages:
+    * I can click "Edit" to make permanent changes to Seddit posts I have posted.
+      * So that I can fix any errors I make in my Seddit posts.
+
+## Deleting Seddit Posts 
+
+* As a logged in and verified user, I want to be able to delete my business by clicking a Delete button associated with my Seddit post anywhere that post appears.
+
+    * I can click "Delete" to permanently delete a Seddit post I have created.
+      * The "Delete" button will verify that I want to delete the Seddit post.
+        * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
 
 
 
