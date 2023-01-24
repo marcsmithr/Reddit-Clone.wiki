@@ -8,6 +8,63 @@
 | email       | string    | not null, unique          |
 | user_name   | string    | not null, unique          |
 | profile_pic | string    |                           |
-| hash_password | string    |                           |
+| hash_password | string  | not null                  |
+
+
+## Posts
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| user_id     | integer   | not null                  |
+| community_id | integer  | not null                  |
+| text         | string   |                           |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
+
+## Post_Images
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| post_id     | integer   | not null                  |
+| image_url   | varchar   | not null                  |
+
+## Post_Likes
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| user_id     | integer   | not null                  |
+| post_id     | integer   | not null                  |
+
+
+## Comments
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| user_id     | integer   | not null                  |
+| post_id     | integer   | not null                  |
+| text         | string   |                           |
+| created_at  | datetime  | not null                  |
+| updated-at  | datetime  | not null                  |
+
+## Comment_Likes
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| user_id     | integer   | not null                  |
+| comment_id  | integer   | not null                  |
+
+## Communities
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| owner_id    | integer   | not null                  |
+| name        | string    | not null                  |
+| description | string    | not null                  |
+| community_image | string |                          |
+| community_header | string |                          |
+
+
