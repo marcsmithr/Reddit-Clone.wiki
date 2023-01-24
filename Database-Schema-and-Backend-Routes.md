@@ -74,6 +74,13 @@
 | community_image | string |                          |
 | community_header | string |                         |
 
+## Community_Users
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| user_id     | integer   | not null                  |
+| community_id  | integer | not null                  |
+
 ## Community_Rules 
 
 | column name | data type | details                   |
