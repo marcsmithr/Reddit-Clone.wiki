@@ -43,6 +43,7 @@
 
   * When I'm on the splash page: 
     * I can view the ten most recently posted Seddit posts.
+    * I can view the ten most liked Seddit posts.
       * So that I can read and interact with the posts of my communities
 
   * As a logged in or logged out user, I want to be able to view a specific Seddit post and its associated comments and likes.
@@ -104,43 +105,44 @@
     * I can click the associated button to interact with another user's comment.
       * So that I can provide my opinion to other user's comments.
 
-## Communities
-### Create a Seddit Community
-* As a logged in user, I want to be able to create a new Seddit post 
+## Sub-Seddit
+* future functionality
+### Create a Sub-Seddit
+* As a logged in user, I want to be able to create a new Sub-Seddit 
 
-  * I can add and image and text for others to respond to
-  * I can view other user's comments and reply
-    * So that I can engage in a discourse about my post
+  * I can add a community image and header
+  * I can add a community description
+    * So that other users can know what the Sub-Seddit is for
 
 
-## Viewing Seddit Posts
-* As a logged in or logged out user, I want to be able to view a selection of the most recent Seddit posts
+## Viewing Sub-Seddits
+* As a logged in or logged out user, I want to be able to search for Sub-Seddits using keywords
 
-  * When I'm on the splash page: 
-    * I can view the ten most recently posted Seddit posts.
-      * So that I can read and interact with the posts of my communities
+  * When I'm on the /search page: 
+    * I can view communities that match a keyword search.
+      * So that I can find Sub-Seddits that interest me
 
-  * As a logged in or logged out user, I want to be able to view a specific Seddit post and its associated comments and likes.
+  * As a logged in or logged out user, I want to be able to view a specific Sub-Seddit and its associated posts.
 
-    * When I'm on the /s/:community/:id page:
-      * I can view the content of the Seddit post, as well as the associated comments and likes.
-        * So that I can read and interact with the posts of my communities, and add to the discourse in the comments.
+    * When I'm on the /s/:community :
+      * I can view the title, image and text of Seddit posts, as well as its amount of likes
+        * So that I can find posts that interest me.
 
-## Updating Seddit Posts
+## Updating Sub-Seddits
 
-* As a logged in user, I want to be able to edit my Seddit posts by clicking an Edit button associated with the Seddit post anywhere that post appears.
+* As a logged in user, I want to be able to edit my Sub-Seddit by clicking an Edit button associated with my Sub-Seddit anywhere it appears.
 
-  * When I'm on the splash page, /s/:community/:id, or /users/:id/fauxtweets pages:
-    * I can click "Edit" to make permanent changes to Seddit posts I have posted.
-      * So that I can fix any errors I make in my Seddit posts.
+  * When I'm on the /s/:community/:id or /users/:id/s pages:
+    * I can click "Edit" to make permanent changes to Sub-Seddits I have created.
+      * So that I can update the Sub-Seddit image, header, or description.
 
 ## Deleting Seddit Posts 
 
-* As a logged in and verified user, I want to be able to delete my business by clicking a Delete button associated with my Seddit post anywhere that post appears.
+* As a logged in and verified user, I want to be able to delete my Sub-Seddit by clicking a Delete button associated with my Sub-Seddit anywhere that Sub-Seddit appears.
 
-    * I can click "Delete" to permanently delete a Seddit post I have created.
-      * The "Delete" button will verify that I want to delete the Seddit post.
-        * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+    * I can click "Delete" to permanently delete a Sub-Seddit I have created.
+      * The "Delete" button will verify that I want to delete the Sub-Seddit.
+        * So that when I no longer want to maintain the Sub-Seddit, I can remove it.
 
 
 
