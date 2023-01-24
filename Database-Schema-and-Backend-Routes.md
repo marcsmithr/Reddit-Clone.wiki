@@ -37,6 +37,13 @@
 | user_id     | integer   | not null                  |
 | post_id     | integer   | not null                  |
 
+## Saved_Posts
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| user_id     | integer   | not null                  |
+| post_id     | integer   | not null                  |
+
 
 ## Comments
 
@@ -65,6 +72,14 @@
 | name        | string    | not null                  |
 | description | string    | not null                  |
 | community_image | string |                          |
-| community_header | string |                          |
+| community_header | string |                         |
+
+## Community_Rules 
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| community_id | string   | not null                  |
+| rule         | string   | not null                  |
+
 
 
