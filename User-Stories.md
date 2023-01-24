@@ -144,6 +144,22 @@
       * The "Delete" button will verify that I want to delete the Sub-Seddit.
         * So that when I no longer want to maintain the Sub-Seddit, I can remove it.
 
+## Search / Filter
+
+### Search Seddit Posts
+
+* As a logged in or logged out user, I want to be able to search through Seddit posts.
+  * I can use a search bar to search through the Seddit posts.
+    * So I can find a post I want to engage with
+
+### Search Sub-Seddits
+
+* As a logged in or logged out user, I want to be able to search through Sub-Seddits.
+  * I can use a search bar to search through the Sub-Seddits.
+    * So I can find a Sub-Seddit I want to engage with
+
+
+
 
 
 
