@@ -38,7 +38,7 @@
     * So that I can engage in a discourse about my post
 
 
-## Viewing Seddit Posts
+### Viewing Seddit Posts
 * As a logged in or logged out user, I want to be able to view a selection of the most recent Seddit posts
 
   * When I'm on the splash page: 
@@ -52,7 +52,7 @@
       * I can view the content of the Seddit post, as well as the associated comments and likes.
         * So that I can read and interact with the posts of my communities, and add to the discourse in the comments.
 
-## Updating Seddit Posts
+### Updating Seddit Posts
 
 * As a logged in user, I want to be able to edit my Seddit posts by clicking an Edit button associated with the Seddit post anywhere that post appears.
 
@@ -60,7 +60,7 @@
     * I can click "Edit" to make permanent changes to Seddit posts I have posted.
       * So that I can fix any errors I make in my Seddit posts.
 
-## Deleting Seddit Posts 
+### Deleting Seddit Posts 
 
 * As a logged in and verified user, I want to be able to delete my business by clicking a Delete button associated with my Seddit post anywhere that post appears.
 
