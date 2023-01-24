@@ -115,7 +115,7 @@
     * So that other users can know what the Sub-Seddit is for
 
 
-## Viewing Sub-Seddits
+### Viewing Sub-Seddits
 * As a logged in or logged out user, I want to be able to search for Sub-Seddits using keywords
 
   * When I'm on the /search page: 
@@ -128,7 +128,7 @@
       * I can view the title, image and text of Seddit posts, as well as its amount of likes
         * So that I can find posts that interest me.
 
-## Updating Sub-Seddits
+### Updating Sub-Seddits
 
 * As a logged in user, I want to be able to edit my Sub-Seddit by clicking an Edit button associated with my Sub-Seddit anywhere it appears.
 
@@ -136,7 +136,7 @@
     * I can click "Edit" to make permanent changes to Sub-Seddits I have created.
       * So that I can update the Sub-Seddit image, header, or description.
 
-## Deleting Seddit Posts 
+### Deleting Seddit Posts 
 
 * As a logged in and verified user, I want to be able to delete my Sub-Seddit by clicking a Delete button associated with my Sub-Seddit anywhere that Sub-Seddit appears.
 
