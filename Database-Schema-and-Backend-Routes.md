@@ -101,7 +101,8 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | user_id     | integer   | not null, foreign key     |
-| community_id  | integer | not null, foreign key     |
+| community_id | integer | not null, foreign key     |
+| is_mod      | boolean | not null                   |
 
 * `user_id` references `users` table
 * `community_id` references `Communities` table
