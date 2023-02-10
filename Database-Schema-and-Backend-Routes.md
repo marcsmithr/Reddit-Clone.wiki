@@ -115,4 +115,12 @@
 
 * `community_id` references `Communities` table
 
+## Community_Rules 
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| community_id | string   | not null, foreign key     |
+| tag          | string   | not null                  |
+
+* `community_id` references `Communities` table
 
